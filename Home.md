@@ -9,6 +9,6 @@ yarn add stimulus
 ```
 
 ```
-yarn add rails-ujs
+[yarn add rails-ujs]
 yard add turbolinks
 ```
