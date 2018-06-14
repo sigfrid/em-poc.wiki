@@ -7,3 +7,8 @@ rails new . --skip-coffee --skip-sprockets --webpack
 yarn add stimulus
 
 ```
+
+```
+yarn add rails-ujs
+yard add turbolinks
+```
