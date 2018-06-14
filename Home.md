@@ -3,7 +3,7 @@
 [brew install yarn --without-node]
 
 cd em-poc
-rails new . --webpack
+rails new . --skip-coffee --skip-sprockets --webpack
 yarn add stimulus
 
 ```
