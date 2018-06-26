@@ -3,7 +3,7 @@
 [brew install yarn --without-node]
 
 cd em-poc
-rails new . --skip-coffee --skip-sprockets --webpack
+rails new . --skip-coffee --skip-sprockets --webpack --database=postgresql
 yarn add stimulus
 
 ```
