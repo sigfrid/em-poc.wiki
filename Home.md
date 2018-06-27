@@ -12,3 +12,10 @@ yarn add stimulus
 [yarn add rails-ujs]
 yard add turbolinks
 ```
+
+
+## ActionCable
+
+```
+yarn add actioncable
+```
