@@ -10,7 +10,7 @@ yarn add stimulus
 
 ```
 [yarn add rails-ujs]
-yard add turbolinks
+yarn add turbolinks
 ```
 
 
@@ -19,3 +19,6 @@ yard add turbolinks
 ```
 yarn add actioncable
 ```
+
+
+**DO NOT USE THE SAME NAME FOR js e css packs**
