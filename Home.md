@@ -1,6 +1,6 @@
 ```
 [brew install node]
-[brew install yarn --without-node]
+[brew install yarn --ignore-dependencies]
 
 cd em-poc
 rails new . --skip-coffee --skip-sprockets --webpack --skip-test-unit --database=postgresql
